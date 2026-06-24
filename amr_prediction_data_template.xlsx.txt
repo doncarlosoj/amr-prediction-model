@@ -1,5 +1,5 @@
 amr_prediction_data_template.xlsx
 amr_model_v2.py
 amr_isolate_example_data.csv
-AMR_next_steps.md
+README.md
 amr_predictions.csv
